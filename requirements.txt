@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-google-genai        # or langchain-openai, whichever you have API access to
+psycopg2-binary
+pandas
+fastapi
+uvicorn
+python-dotenv
+sqlalchemy
